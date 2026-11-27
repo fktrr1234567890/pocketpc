@@ -107,7 +107,8 @@ public class MainActivity extends Activity {
                         | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
     }
 
-    boolean isImmersive() {
+    /** 注意：不能叫 isImmersive()，Activity 已有同名 public 方法，会编译失败。 */
+    boolean isImmersiveMode() {
         int flags = getWindow().getDecorView().getSystemUiVisibility();
         return (flags & View.SYSTEM_UI_FLAG_FULLSCREEN) != 0;
     }

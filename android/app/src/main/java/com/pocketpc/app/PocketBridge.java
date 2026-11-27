@@ -60,7 +60,7 @@ public class PocketBridge {
         activity.runOnUiThread(() -> {
             if (activity instanceof MainActivity) {
                 MainActivity main = (MainActivity) activity;
-                main.applyImmersive(!main.isImmersive());
+                main.applyImmersive(!main.isImmersiveMode());
             }
         });
     }
