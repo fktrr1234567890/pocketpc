@@ -1,0 +1,18 @@
+# 本地测试产物
+.test/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/www/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
+*.log
